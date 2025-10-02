@@ -18,9 +18,6 @@ public class Coupon {
     @Column(nullable = false)
     private int issuedCount;
 
-    @Version // <- 추가
-    private Long version;
-
     public boolean issueOne() {
         if (issuedCount >= totalQuantity) return false;
         issuedCount += 1;
